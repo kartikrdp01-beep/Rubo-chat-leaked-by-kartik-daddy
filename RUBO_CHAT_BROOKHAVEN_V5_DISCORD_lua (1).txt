@@ -109,8 +109,8 @@ local POLL_TIME = 1.5
 local MAX_MSG = 45
 local MAX_TEXT = 180
 local MAX_BIO = 140
-local OWNER_NAME = "WORLD_RULER07"
-local OWNER_LIKES = 10000000
+local OWNER_NAME = "UskaHuYawr"
+local OWNER_LIKES = 90000000000
 local TYPING_TTL = 4
 local PROMO_TIME = 120          -- 2 minutes (Brookhaven chat promo)
 local RATE_LIMIT_MS = 350
@@ -3243,7 +3243,7 @@ loadLeaderboard = function()
     end
     if not foundOwner then
         table.insert(list, {
-            name = "WORLD_RULER07",
+            name = "UskaHuYawr",
             likes = OWNER_LIKES,
             uid = state.ownerUserId and tostring(state.ownerUserId) or "0",
             effect = "Unicorn",
